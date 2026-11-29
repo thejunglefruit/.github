@@ -9,7 +9,6 @@ I build the tools behind the work: pipelines that turn a brief into motion, scri
 | Repository | What it does |
 |---|---|
 | [edit-as-data](https://github.com/thejunglefruit/edit-as-data) | Write the edit as data, cut it to the beat, render it with ffmpeg and open it in Premiere (FCP7 XML / EDL) |
-| [lora-forge](https://github.com/thejunglefruit/lora-forge) | Dataset intake, validation and captioning for LoRA training, with a CLI and a React web app |
 | [type-specimen-finder](https://github.com/thejunglefruit/type-specimen-finder) | Picks typefaces by measuring the drawing of their letters and prints a PDF specimen book with licences |
 | [comfyui-production-nodes](https://github.com/thejunglefruit/comfyui-production-nodes) | Four ComfyUI nodes for generative production: prompt batches from CSV, a quality gate, .cube LUTs and a run manifest for provenance |
 | [comfyui-profile-calibrator](https://github.com/thejunglefruit/comfyui-profile-calibrator) | Repeatable ComfyUI runs: workflow templates, grid calibration with automatic scoring, held-out profile promotion and drift monitoring |
@@ -18,4 +17,4 @@ I build the tools behind the work: pipelines that turn a brief into motion, scri
 
 More on the way: Adobe automation and AI image pipelines.
 
-All code is free software under GPL-3.0-or-later, except comfyui-profile-calibrator and lora-forge, which are AGPL-3.0-or-later. Commercial licences are available on request.
+All code is free software under GPL-3.0-or-later, except comfyui-profile-calibrator, which is AGPL-3.0-or-later. Commercial licences are available on request.
