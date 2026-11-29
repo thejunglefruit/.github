@@ -8,13 +8,8 @@ I build the tools behind the work: pipelines that turn a brief into motion, scri
 
 | Repository | What it does |
 |---|---|
-| [edit-as-data](https://github.com/thejunglefruit/edit-as-data) | Write the edit as data, cut it to the beat, render it with ffmpeg and open it in Premiere (FCP7 XML / EDL) |
 | [type-specimen-finder](https://github.com/thejunglefruit/type-specimen-finder) | Picks typefaces by measuring the drawing of their letters and prints a PDF specimen book with licences |
-| [comfyui-production-nodes](https://github.com/thejunglefruit/comfyui-production-nodes) | Four ComfyUI nodes for generative production: prompt batches from CSV, a quality gate, .cube LUTs and a run manifest for provenance |
-| [comfyui-profile-calibrator](https://github.com/thejunglefruit/comfyui-profile-calibrator) | Repeatable ComfyUI runs: workflow templates, grid calibration with automatic scoring, held-out profile promotion and drift monitoring |
-| [hardened-node-backend](https://github.com/thejunglefruit/hardened-node-backend) | A zero-dependency hardening kit for Node APIs, with a battery of 24 attacks that proves it |
-| [verified-oss-library](https://github.com/thejunglefruit/verified-oss-library) | Install open-source tools only after checking the official SHA256, Defender and a malware-pattern scan |
 
-More on the way: Adobe automation and AI image pipelines.
+More on the way: free scripts for Adobe After Effects, Photoshop and Illustrator.
 
-All code is free software under GPL-3.0-or-later, except comfyui-profile-calibrator, which is AGPL-3.0-or-later. Commercial licences are available on request.
+All code is free software under GPL-3.0-or-later. Commercial licences are available on request.
